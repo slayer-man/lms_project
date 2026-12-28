@@ -19,7 +19,7 @@
 
 1. **Клонируйте репозиторий и перейдите в папку проекта:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/slayer-man/lms_project.git
    cd lms_project
    ```
 
